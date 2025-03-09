@@ -1,4 +1,3 @@
-```plaintext
 [Home](Home)
 
 [Visão Geral](VisaoGeral)
