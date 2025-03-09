@@ -27,7 +27,7 @@ O projeto "WebHamburgueria" é uma aplicação web desenvolvida para gerenciar p
 
 ## Estrutura da Wiki
 
-- **[Visão Geral](wiki/VisaoGeral)**: Descrição detalhada do projeto, objetivos e escopo.
+- **[Visão Geral](wiki/Visão Geral)**: Descrição detalhada do projeto, objetivos e escopo.
 - **[Instalação](wiki/Instalacao)**: Guia passo a passo para instalar e configurar o projeto.
 - **[Uso e Funcionalidades](wiki/UsoFuncionalidades)**: Instruções sobre como usar as funcionalidades principais do sistema.
 - **[Dicas de Uso e Boas Práticas](wiki/DicasBoasPraticas)**: Recomendações para uso eficiente e seguro do sistema.
