@@ -1,6 +1,6 @@
 ## Contato e Suporte
 
-Para mais informações ou suporte, [pergunte](https://github.com/SenacPPR-TI51GrupoWebLuiz-Henrique/WebHamburgueria/discussions/new?category=q-a) para os desenvolvedores do projeto:
+Para mais informações ou suporte, [pergunte](https://github.com/SenacPPR-TI51GrupoWebLuiz-Henrique/WebHamburgueria/discussions/new?category=q-a) aos desenvolvedores do projeto:
 
 - **Luiz H. D. Alecrim**: [GitHub](https://github.com/Lu1zH3nr1qu3DA)
 - **HenriqueSF1**: [GitHub](https://github.com/HenriqueSF1)
