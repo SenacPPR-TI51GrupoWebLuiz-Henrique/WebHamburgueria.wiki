@@ -1,5 +1,3 @@
----
-
 ## Contato e Suporte
 
 Para mais informações ou suporte, entre em contato com os desenvolvedores do projeto:
