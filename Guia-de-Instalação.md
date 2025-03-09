@@ -18,7 +18,7 @@ Este guia fornece as instruções necessárias para instalar e configurar o proj
 2. Abra o projeto no Visual Studio.
 3. Configure a string de conexão no arquivo `ConnectionStrings.config`.
 4. Crie o banco de dados.
-5. Execute o projeto (F5 ou Ctrl + F5).
+5. Execute o projeto (`F5` ou `Ctrl + F5`).
 
 ### Configuração
 
