@@ -4,7 +4,7 @@ Este é o Projeto Integrador da turma TI51 do Senac de Presidente Prudente. Noss
 
 ## Sobre o Projeto
 
-O projeto "WebHamburgueria" é uma aplicação web desenvolvida para gerenciar pedidos de uma hamburgueria. A aplicação permite que os funcionários criem pedidos para os clientes e permite que os funcionários gerenciem esses pedidos de forma eficiente.
+O projeto "WebHamburgueria" é uma aplicação web desenvolvida para gerenciar pedidos de uma hamburgueria. A aplicação permite que os atendentes criem pedidos para os clientes e permite que os funcionários gerenciem esses pedidos de forma eficiente.
 
 ## Tecnologias Utilizadas
 
