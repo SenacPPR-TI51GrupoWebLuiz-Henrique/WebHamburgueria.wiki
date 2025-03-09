@@ -18,7 +18,7 @@ O projeto "WebHamburgueria" é uma aplicação web desenvolvida para gerenciar p
 ## Funcionalidades
 
 - **Cadastro de Clientes**: Permite o cadastro de novos clientes.
-- **Realização de Pedidos**: Os clientes podem realizar pedidos online.
+- **Realização de Pedidos**: Os atendentes podem realizar pedidos para os clientes.
 - **Gerenciamento de Pedidos**: Os funcionários podem visualizar e gerenciar os pedidos realizados.
 
 <!--
