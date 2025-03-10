@@ -16,9 +16,10 @@ Este guia fornece as instruções necessárias para instalar e configurar o proj
    git clone https://github.com/SenacPPR-TI51GrupoWebLuiz-Henrique/WebHamburgueria.git
    ```
 2. Abra o projeto no Visual Studio.
-3. Configure a string de conexão no arquivo `ConnectionStrings.config`.
-4. Crie o banco de dados.
-5. Execute o projeto (`F5` ou `Ctrl + F5`).
+3. Renomeie `ConnectionStrings-template.config` para `ConnectionStrings.config`.
+4. Configure a string de conexão no arquivo `ConnectionStrings.config`.
+5. Crie o banco de dados.
+6. Execute o projeto (`F5` ou `Ctrl + F5`).
 
 ### Configuração
 
