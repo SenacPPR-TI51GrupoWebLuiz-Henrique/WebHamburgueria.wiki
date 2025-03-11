@@ -5,20 +5,34 @@ Bem-vindo à seção de Uso e Funcionalidades do projeto **WebHamburgueria**. Es
 #### Fluxo Principal
 
 1. **Login no Sistema**
+
+   ![image](https://github.com/user-attachments/assets/fd248330-72dd-44f0-a694-54c3bc9c72b4)
+
    - Acesse a página de login e entre com suas credenciais.
    
 2. **Tela de Produtos**
    - Após o login, navegue até a tela de Produtos (`/Produto/Index`).
+
+   ![image](https://github.com/user-attachments/assets/358061a4-40be-491e-b007-6f4d3c4e5710)
+
    - Aqui, você pode visualizar todos os produtos cadastrados no sistema.
    
 3. **Cadastro de Novo Produto**
    - Para adicionar um novo produto, clique em "Criar Novo".
+
+   ![image](https://github.com/user-attachments/assets/c4258634-8c1f-4a1b-b3fd-80ca63bba16e)
+
    - Preencha as informações necessárias, como nome do produto, preço, etc.
    - Salve o produto. O sistema armazenará as informações no banco de dados e retornará para a listagem de produtos.
+
+   ![image](https://github.com/user-attachments/assets/8c18a812-a119-417c-a0ad-932ec6ac7b33)
+
    
 4. **Realização de Pedidos**
    - Os atendentes podem realizar pedidos que serão processados e armazenados no sistema.
+<!--
    - Futuramente, essa funcionalidade estará disponível para os clientes realizarem seus pedidos online.
+-->
 
 5. **Acompanhamento dos Pedidos**
    - Funcionários podem acompanhar os pedidos em tempo real, visualizando aqueles que estão na fila e os que já foram concluídos.
